@@ -3,6 +3,34 @@
 All notable changes to LeapMotor Mate are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## 5.10.0 — 2026-12-06
+
+See [the notes](docs/releases/v5.10.0.md).
+
+- **A faint grid on every chart** ([#525](https://github.com/ProtossBlaster/leapmotor-mate/pull/525), @arekm).
+  A horizontal line at each number of the scale, one colour on every chart; no vertical lines.
+- **A scale's numbers are the values of its lines** ([#525](https://github.com/ProtossBlaster/leapmotor-mate/pull/525), @arekm).
+  Battery health's capacity scale goes in whole steps; the consumption ranking and parked drain show up to two decimals.
+
+## 5.9.1 — 2026-12-06
+
+See [the notes](docs/releases/v5.9.1.md).
+
+- **The T03 has no separate A/C Off tile** ([#510](https://github.com/ProtossBlaster/leapmotor-mate/issues/510), @chengler).
+  *Turn Off* on the Cool, Heat or Vent tile that is on sends the same full off.
+
+## 5.9.0 — 2026-12-06
+
+See [the notes](docs/releases/v5.9.0.md).
+
+- **The Overview says how fast the car charges** ([#520](https://github.com/ProtossBlaster/leapmotor-mate/pull/520), @arekm).
+  While the car charges, the charge chip adds the level gained per hour and the range gained per hour,
+  measured over the last half hour of readings, from one rise of the level to another.
+- **State fits its box in every language** ([#523](https://github.com/ProtossBlaster/leapmotor-mate/issues/523), @Dawe02).
+  On the status card *State* has a row of its own, with *Speed* and *Gear* below it.
+- **The diagnostics bundle describes the cloud's charge records** ([#524](https://github.com/ProtossBlaster/leapmotor-mate/pull/524), @arekm).
+  Their period, the type the cloud gave them and how many carry a position; no position is printed.
+
 ## 5.8.0 — 2026-12-04
 
 See [the notes](docs/releases/v5.8.0.md).
